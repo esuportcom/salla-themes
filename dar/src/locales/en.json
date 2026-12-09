@@ -1,0 +1,16 @@
+{
+  "common": {
+    "shop": "Shop",
+    "shop_now": "Shop now",
+    "featured": "Featured products",
+    "authentic": "✓ 100% Authentic",
+    "fast": "🚚 Fast delivery",
+    "cod": "💵 Cash on delivery",
+    "home": "Home",
+    "description": "Product description",
+    "trust_1": "Easy returns",
+    "trust_2": "Authentic products",
+    "trust_3": "Fast shipping",
+    "trust_4": "Secure payment & cash on delivery"
+  }
+}

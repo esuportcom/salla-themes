@@ -1,0 +1,4 @@
+{% extends "layouts.master" %}
+{% block content %}
+<div class="wrap block">{% hook 'cart:items.start' %}<salla-cart></salla-cart>{% hook 'cart:items.end' %}</div>
+{% endblock %}

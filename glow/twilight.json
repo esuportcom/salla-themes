@@ -1,0 +1,170 @@
+{
+  "name": {
+    "ar": "جلو للتجميل",
+    "en": "Glow Beauty"
+  },
+  "description": {
+    "ar": "ثيم متجر مستحضرات تجميل وعناية",
+    "en": "Beauty and skincare store theme"
+  },
+  "repository": "",
+  "author_email": "",
+  "support_url": "https://salla.dev",
+  "features": [],
+  "settings": [
+    {
+      "type": "string",
+      "id": "hero_image",
+      "label": "Hero image",
+      "format": "image"
+    },
+    {
+      "type": "string",
+      "id": "hero_title",
+      "label": "Hero title"
+    },
+    {
+      "type": "string",
+      "id": "announcement",
+      "label": "Announcement bar text"
+    },
+    {
+      "type": "string",
+      "format": "text",
+      "id": "whatsapp_number",
+      "label": "WhatsApp number (international, no +)"
+    },
+    {
+      "type": "string",
+      "format": "text",
+      "id": "social_facebook",
+      "label": "Facebook URL"
+    },
+    {
+      "type": "string",
+      "format": "text",
+      "id": "social_linkedin",
+      "label": "LinkedIn URL"
+    },
+    {
+      "type": "string",
+      "format": "text",
+      "id": "social_youtube",
+      "label": "YouTube URL"
+    },
+    {
+      "type": "string",
+      "format": "text",
+      "id": "social_instagram",
+      "label": "Instagram URL"
+    },
+    {
+      "type": "string",
+      "format": "text",
+      "id": "social_pinterest",
+      "label": "Pinterest URL"
+    },
+    {
+      "type": "string",
+      "format": "text",
+      "id": "social_x",
+      "label": "X URL"
+    },
+    {
+      "type": "string",
+      "format": "text",
+      "id": "social_tiktok",
+      "label": "TikTok URL"
+    },
+    {
+      "type": "string",
+      "format": "text",
+      "id": "social_snapchat",
+      "label": "Snapchat URL"
+    },
+    {
+      "type": "string",
+      "format": "text",
+      "id": "social_telegram",
+      "label": "Telegram URL"
+    },
+    {
+      "type": "boolean",
+      "format": "switch",
+      "id": "pay_cod",
+      "label": "Show Cash on delivery badge",
+      "value": true
+    },
+    {
+      "type": "boolean",
+      "format": "switch",
+      "id": "pay_tamara",
+      "label": "Show Tamara badge",
+      "value": true
+    },
+    {
+      "type": "boolean",
+      "format": "switch",
+      "id": "pay_tabby",
+      "label": "Show Tabby badge",
+      "value": true
+    },
+    {
+      "type": "boolean",
+      "format": "switch",
+      "id": "pay_gpay",
+      "label": "Show Google Pay badge",
+      "value": true
+    },
+    {
+      "type": "boolean",
+      "format": "switch",
+      "id": "pay_applepay",
+      "label": "Show Apple Pay badge",
+      "value": true
+    },
+    {
+      "type": "boolean",
+      "format": "switch",
+      "id": "pay_mastercard",
+      "label": "Show Mastercard badge",
+      "value": true
+    },
+    {
+      "type": "boolean",
+      "format": "switch",
+      "id": "pay_visa",
+      "label": "Show Visa badge",
+      "value": true
+    },
+    {
+      "type": "boolean",
+      "format": "switch",
+      "id": "pay_instapay",
+      "label": "Show InstaPay badge",
+      "value": true
+    },
+    {
+      "type": "boolean",
+      "format": "switch",
+      "id": "pay_mada",
+      "label": "Show mada badge",
+      "value": false
+    },
+    {
+      "type": "boolean",
+      "format": "switch",
+      "id": "pay_stcpay",
+      "label": "Show STC Pay badge",
+      "value": false
+    },
+    {
+      "type": "boolean",
+      "format": "switch",
+      "id": "pay_paypal",
+      "label": "Show PayPal badge",
+      "value": false
+    }
+  ],
+  "components": []
+}

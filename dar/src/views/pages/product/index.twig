@@ -1,0 +1,4 @@
+{% extends "layouts.master" %}
+{% block content %}
+<div class="wrap block"><h1>{{ page.title ?? '' }}</h1><salla-products-list source="{{ source ?? 'latest' }}"></salla-products-list></div>
+{% endblock %}

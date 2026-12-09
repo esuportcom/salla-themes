@@ -1,0 +1,10 @@
+{% extends "layouts.master" %}
+{% block content %}
+<section class="hero" {% if not theme.settings.get('hero_image') %}style="background:var(--surface)"{% endif %}>
+  {% if theme.settings.get('hero_image') %}<img class="hero__img" src="{{ theme.settings.get('hero_image') }}" alt="">{% endif %}
+  <div class="hero__inner wrap"><h1>{{ theme.settings.get('hero_title') ?: 'Next-level electronics' }}</h1><p>{{ trans('common.fast') }} · {{ trans('common.cod') }}</p><a class="btn" href="#products">{{ trans('common.shop_now') }}</a></div>
+</section>
+<section class="wrap trust-badges"><div>{{ trans('common.authentic') }}</div><div>{{ trans('common.fast') }}</div><div>{{ trans('common.cod') }}</div></section>
+<section class="wrap block" id="products"><div class="block__head"><h2>{{ trans('common.featured') }}</h2></div>
+  <salla-products-list source="latest" limit="8"></salla-products-list></section>
+{% endblock %}
